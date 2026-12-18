@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SD Negeri 17 Batu Badinding</title>
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --surface: #ffffff;
+      --primary: #0f4c81;
+      --accent: #d99b26;
+      --text: #1e293b;
+      --muted: #475569;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, var(--primary), #1b6ca8);
+      color: #fff;
+      padding: 2.25rem 1.25rem;
+      text-align: center;
+    }
+    header h1 { font-size: 1.75rem; margin-bottom: 0.35rem; }
+    header p { opacity: 0.92; font-size: 0.98rem; }
+    nav {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .nav-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding: 0.6rem 1rem;
+    }
+    nav a {
+      text-decoration: none;
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 0.92rem;
+      padding: 0.4rem 0.75rem;
+      border-radius: 8px;
+      white-space: nowrap;
+    }
+    nav a:hover { background: #eaf2f9; }
+    main { max-width: 960px; margin: 1.5rem auto; padding: 0 1rem; display: grid; gap: 1.25rem; }
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.35rem;
+    }
+    h2 {
+      font-size: 1.2rem;
+      color: var(--primary);
+      margin-bottom: 0.75rem;
+      border-left: 4px solid var(--accent);
+      padding-left: 0.6rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 0.9rem;
+    }
+    .card {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem;
+      background: #fafcff;
+    }
+    .card h3 { font-size: 1rem; margin-bottom: 0.35rem; color: var(--text); }
+    .meta { font-size: 0.85rem; color: var(--muted); margin-bottom: 0.4rem; }
+    .btn {
+      display: inline-block;
+      margin-top: 0.6rem;
+      background: var(--primary);
+      color: #fff;
+      text-decoration: none;
+      padding: 0.5rem 0.95rem;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+    footer {
+      text-align: center;
+      padding: 1.75rem 1rem;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>SD Negeri 17 Batu Badinding</h1>
+    <p>Website Informasi, Profil, Pengumuman & Layanan Masyarakat</p>
+  </header>
+
+  <nav>
+    <div class="nav-inner">
+      <a href="#profil">Profil</a>
+      <a href="#pengumuman">Pengumuman</a>
+      <a href="#galeri">Galeri</a>
+      <a href="#kontak">Kontak</a>
+    </div>
+  </nav>
+
+  <main>
+    <section id="profil">
+      <h2>Profil Sekolah</h2>
+      <p>
+        Selamat datang di portal resmi <strong>SD Negeri 17 Batu Badinding</strong>.
+        Halaman ini memuat informasi dasar sekolah, kegiatan peserta didik, serta kanal komunikasi publik.
+      </p>
+      <div class="grid" style="margin-top:0.9rem;">
+        <div class="card">
+          <h3>Visi</h3>
+          <p class="meta">Isi visi sekolah sesuai dokumen resmi.</p>
+        </div>
+        <div class="card">
+          <h3>Misi</h3>
+          <p class="meta">Isi poin misi utama sekolah di sini.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="pengumuman">
+      <h2>Pengumuman & Informasi</h2>
+      <div class="grid">
+        <div class="card">
+          <div class="meta">Desember 2026</div>
+          <h3>Informasi Akademik & Kalender</h3>
+          <p>Jadwal pembagian rapor, libur semester, dan persiapan semester berikutnya akan diperbarui di sini.</p>
+        </div>
+        <div class="card">
+          <div class="meta">Layanan Publik</div>
+          <h3>Aspirasi & Survei Kepuasan</h3>
+          <p>Orang tua dan masyarakat dapat menyampaikan masukan melalui tautan formulir resmi sekolah.</p>
+          <a class="btn" href="#kontak">Lihat Kontak</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeri">
+      <h2>Galeri Kegiatan</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Kegiatan Belajar Mengajar</h3>
+          <p class="meta">Foto kegiatan kelas dapat diunggah ke repository lalu ditautkan di sini.</p>
+        </div>
+        <div class="card">
+          <h3>Kegiatan Ekstrakurikuler & Peringatan Hari Besar</h3>
+          <p class="meta">Dokumentasi acara sekolah dan tampilan IFP.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontak">
+      <h2>Kontak & Lokasi</h2>
+      <p><strong>Alamat:</strong> Batu Badinding, Kota Padang, Sumatera Barat</p>
+      <p><strong>Email / WA Resmi:</strong> (lengkapi saat data siap)</p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 SD Negeri 17 Batu Badinding · Diterbitkan via GitHub Pages
+  </footer>
+</body>
+</html>
